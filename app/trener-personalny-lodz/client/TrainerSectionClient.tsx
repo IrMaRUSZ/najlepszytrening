@@ -574,7 +574,7 @@ const TrainerSectionClient = () => {
 {React.useMemo(() => (
             <div className={styles.calendlyIframe}>
               <iframe
-                src="https://calendly.com/maruszewskiirek?hide_gdpr_banner=1&embed_domain=najlepszytrening.pl&embed_type=Inline"
+                src="https://calendly.com/maruszewskiirek/new-meeting?hide_gdpr_banner=1&embed_domain=najlepszytrening.pl&embed_type=Inline"
                 width="100%"
                 height="100%"
                 frameBorder="0"

@@ -59,4 +59,4 @@ Podczas krótkiego spotkania sprawdzę Twoje wzorce ruchowe, porozmawiamy o Twoj
 
 Zajmie Ci to 15 sekund.
 
-[Kliknij tutaj, aby umówić się na darmową, niezobowiązującą konsultację przez mój kalendarz](https://calendly.com/maruszewskiirek)
+[Kliknij tutaj, aby umówić się na darmową, niezobowiązującą konsultację przez mój kalendarz](https://calendly.com/maruszewskiirek/new-meeting)

@@ -17,7 +17,7 @@ interface CalendlyCTAProps {
   onClick?: () => void;
 }
 
-const DEFAULT_CALENDLY_URL = 'https://calendly.com/maruszewskiirek';
+const DEFAULT_CALENDLY_URL = 'https://calendly.com/maruszewskiirek/new-meeting';
 
 export default function CalendlyCTA({
   ctaSource,

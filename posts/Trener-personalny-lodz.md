@@ -159,7 +159,7 @@ Jeśli szukasz profesjonalnego [trenera personalnego w Łodzi](/), który napraw
 
 - 📞 [Zadzwoń i umów się na trening](/kontakt)
 - 📧 [Napisz wiadomość](/kontakt)
-- 📅 [Zarezerwuj bezpłatną konsultację](https://calendly.com/maruszewskiirek)
+- 📅 [Zarezerwuj bezpłatną konsultację](https://calendly.com/maruszewskiirek/new-meeting)
 
 Pamiętaj, że pierwszy krok jest najtrudniejszy, ale obiecuję - nie pożałujesz tej decyzji. Razem stworzymy plan, który pozwoli Ci osiągnąć formę, o jakiej marzysz, w sposób bezpieczny i efektywny.
 
