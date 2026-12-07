@@ -156,7 +156,7 @@ const ContactModal = ({ buttonText = "Zacznij działać" }) => {
               </div>
             ) : (
               <>
-                <h3 className={styles.formTitle}>Umów darmową konsultację</h3>
+                <h3 className={styles.formTitle}>Umów rozmowę</h3>
                 
                 <form onSubmit={handleSubmit} className={styles.form}>
                   <div className={styles.formGroup}>

@@ -220,7 +220,7 @@ Pamiętaj, że trwała zmiana wymaga czasu i cierpliwości. Sukces to nie tylko 
 
 Potrzebujesz profesjonalnego wsparcia w zmianie nawyków? Jestem trenerem personalnym z Łodzi specjalizującym się w transformacjach bez diet!
 
-Umów się na DARMOWĄ konsultację i dowiedz się, jakie małe zmiany przyniosą CI największe rezultaty! Podczas spotkania:
+Umów się na rozmowę i dowiedz się, jakie małe zmiany przyniosą CI największe rezultaty! Podczas spotkania:
 - Zidentyfikujemy Twoje największe przeszkody w utracie wagi
 - Stworzę indywidualną mapę drogową zmian dopasowaną do Twojego stylu życia
 - Pokażę Ci dokładnie, jak komponować posiłki, które zaspokoją głód i pomogą schudnąć

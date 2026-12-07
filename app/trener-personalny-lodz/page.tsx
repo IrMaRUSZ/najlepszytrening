@@ -3,13 +3,13 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Trening Personalny Łódź | Siłownia i Z Dojazdem | I. Maruszewski',
+    absolute: 'Trening Personalny Łódź | Just Gym | I. Maruszewski',
   },
-  description: "Skuteczny trening personalny w Łodzi (Just Gym Gojawiczyńskiej) oraz treningi z dojazdem na Widzew, Centrum, Górna. Zobacz jak wygląda współpraca i zarezerwuj termin!",
-  keywords: "trening personalny Łódź, indywidualne treningi Łódź, trener z dojazdem Łódź, trener Just Gym Łódź, ćwiczenia z fizjoterapeutą",
+  description: "Trening personalny w Łodzi na siłowni Just Gym (ul. Gojawiczyńskiej) prowadzony przez fizjoterapeutę. Zobacz, jak wygląda współpraca, i zarezerwuj termin.",
+  keywords: "trening personalny Łódź, indywidualne treningi Łódź, trener Just Gym Łódź, ćwiczenia z fizjoterapeutą",
   openGraph: {
-     title: "Trening Personalny Łódź | Siłownia i Z Dojazdem",
-    description: "Certyfikowany trener personalny w Łodzi z doświadczeniem fizjoterapeuty. Skuteczne indywidualne plany treningowe, wsparcie dietetyczne i treningi z dojazdem. Pierwsze konsultacje gratis!",
+     title: "Trening Personalny Łódź | Just Gym",
+    description: "Certyfikowany trener personalny w Łodzi z doświadczeniem fizjoterapeuty. Skuteczne indywidualne plany treningowe, wsparcie dietetyczne i treningi na siłowni Just Gym.",
     url: "https://www.najlepszytrening.pl/trener-personalny-lodz",
     type: "website",  
     images: [

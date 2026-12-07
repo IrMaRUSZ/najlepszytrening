@@ -391,3 +391,146 @@
   z-index: 10;
   backdrop-filter: blur(4px);
 }
+/* Prezentacja aplikacji: wiersze funkcja + screen */
+.heroCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  background-color: var(--primary);
+  color: #111;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.heroHint {
+  margin-top: 0.75rem;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.showcase {
+  display: grid;
+  gap: 5rem;
+  margin: 2rem 0 6rem;
+}
+
+.showcaseRow {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .showcaseRow {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+  .showcaseRowReverse .showcaseText {
+    order: 2;
+  }
+}
+
+.showcaseLabel {
+  color: #fca311;
+  font-weight: bold;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.showcaseText h3 {
+  color: #fff;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.showcaseText p {
+  color: #9ca3af;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.showcaseList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.showcaseList li {
+  display: flex;
+  gap: 0.6rem;
+  color: #d1d5db;
+  line-height: 1.5;
+}
+
+.showcaseList li::before {
+  content: "✓";
+  color: #fca311;
+  font-weight: bold;
+}
+
+.phones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.phone {
+  width: min(46%, 260px);
+  border-radius: 28px;
+  border: 6px solid #2a2a2a;
+  background: #000;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.phoneSingle {
+  width: min(70%, 300px);
+}
+
+.weekGrid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .weekGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.weekItem {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.weekItem strong {
+  display: block;
+  color: #fca311;
+  margin-bottom: 0.4rem;
+}
+
+.weekItem p {
+  color: #9ca3af;
+  line-height: 1.6;
+  margin: 0;
+}

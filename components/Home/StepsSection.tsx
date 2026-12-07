@@ -37,8 +37,8 @@ const StepsSection = () => {
                     {[
                         {
                             icon: <Calendar />,
-                            title: "1. Bezpłatna konsultacja",
-                            description: "Poznajemy się, wykonujemy pomiary i ustalamy plan działania dopasowany do Twoich celów."
+                            title: "1. Rozmowa i pierwszy trening",
+                            description: "Krótka rozmowa o Twoim celu. Na pierwszym treningu wykonujemy pomiary, testy ruchowe i ustalamy plan działania."
                         },
                         {
                             icon: <Dumbbell />,
@@ -82,7 +82,7 @@ const StepsSection = () => {
 
                 <div className={styles.ctaSection}>
                     <h3>Gotowy na zmiany?</h3>
-                    <p>Umów się na darmową konsultację i przekonaj się, że tym razem może być inaczej</p>
+                    <p>Umów rozmowę i przekonaj się, że tym razem może być inaczej</p>
                     
                     {/* CRO: CZYSTY LINK DO CALENDLY ZAMIAST PROBLEMATYCZNEGO FORMULARZA */}
                     <div className={styles.contactSection}>
@@ -97,7 +97,7 @@ const StepsSection = () => {
                     </div>
 
                     <span className={styles.guarantee}>
-                        Jeśli po konsultacji stwierdzisz, że to nie dla Ciebie - nie płacisz nic
+                        Po pierwszym treningu sam decydujesz o dalszej współpracy. Bez umów i zobowiązań.
                     </span>
                 </div>
             </div>

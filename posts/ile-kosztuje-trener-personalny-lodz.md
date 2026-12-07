@@ -45,18 +45,20 @@ Dlaczego trenerzy (w tym ja) tak bardzo preferują pakiety? Nie chodzi tylko o f
 
 Jako certyfikowany trener personalny i fizjoterapeuta pracujący w Łodzi (Just Gym przy ul. Gojawiczyńskiej), cenię pełną przejrzystość. Oto moje stawki na 2026 rok:
 
-*   **Pojedynczy trening / Konsultacja fizjoterapeutyczna:** 220 zł
+*   **Pojedynczy trening / Trening medyczny:** 250 zł
 *   **Pakiet 10 treningów:** 1800 zł (180 zł za sesję – to najczęściej wybierana opcja na start)
 *   **Pakiet 20 treningów:** 3200 zł (160 zł za sesję)
+
+Pakiety są płatne z góry, przed pierwszym treningiem z pakietu.
 
 *Uwaga: Do powyższych kwot należy doliczyć aktywny karnet do klubu Just Gym lub kartę sportową*
 
 ## Zanim wydasz pierwszą złotówkę
 
-Wybór trenera to ważna decyzja – spędzicie razem mnóstwo czasu, czasem wylewając siódme poty. Musicie nadawać na tych samych falach. Dlatego u mnie pierwsza konsultacja zawsze jest bezpłatna. 
+Wybór trenera to ważna decyzja – spędzicie razem mnóstwo czasu, czasem wylewając siódme poty. Musicie nadawać na tych samych falach. Dlatego pierwszy trening zaczynam od poznania Ciebie. 
 
-Podczas krótkiego spotkania sprawdzę Twoje wzorce ruchowe, porozmawiamy o Twojej historii medycznej, celach i ocenimy, czy moja metoda pracy Ci odpowiada.
+Na pierwszym treningu sprawdzę Twoje wzorce ruchowe, porozmawiamy o Twojej historii medycznej, celach i ocenimy, czy moja metoda pracy Ci odpowiada.
 
 Zajmie Ci to 15 sekund.
 
-[Kliknij tutaj, aby umówić się na darmową, niezobowiązującą konsultację przez mój kalendarz](https://calendly.com/maruszewskiirek/new-meeting)
+[Kliknij tutaj, aby umówić rozmowę przez mój kalendarz](https://calendly.com/maruszewskiirek/new-meeting)

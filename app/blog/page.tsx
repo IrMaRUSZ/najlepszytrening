@@ -139,7 +139,7 @@ export default async function BlogPage() {
       {/* Sekcja CTA */}
       <div className={styles.ctaSection}>
         <h2>Szukasz trenera personalnego w Łodzi?</h2>
-        <p>Zapraszam na konsultację. Razem ustalimy plan działania dopasowany do Twoich potrzeb i możliwości.</p>
+        <p>Zapraszam na rozmowę. Razem ustalimy plan działania dopasowany do Twoich potrzeb i możliwości.</p>
         <div className={styles.ctaButtons}>
           <Link href="/kontakt" className={styles.primaryButton}>
             Umów spotkanie

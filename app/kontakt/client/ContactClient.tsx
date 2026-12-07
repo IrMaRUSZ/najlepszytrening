@@ -118,7 +118,7 @@ export default function ContactClient() {
             <div className={styles.formGroup}>
               <textarea
                 name="message"
-                placeholder="Twoja wiadomość - napisz z jakiej dzielnicy jesteś i jakie masz cele treningowe"
+                placeholder="Twoja wiadomość - napisz, jakie masz cele treningowe"
                 required
                 value={formData.message}
                 onChange={handleChange}

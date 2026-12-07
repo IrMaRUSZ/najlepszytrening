@@ -63,7 +63,7 @@ export default function Navbar() {
             <CalendlyCTA
               ctaSource="navbar_desktop"
               serviceType="general"
-              ctaLabel="Darmowa Konsultacja"
+              ctaLabel="Umów rozmowę"
               onClick={closeMenu} 
               style={{
                 background: 'var(--primary)', 
@@ -75,7 +75,7 @@ export default function Navbar() {
                 boxShadow: '0 2px 10px rgba(255, 69, 0, 0.2)'
               }}
             >
-              Darmowa Konsultacja
+              Umów rozmowę
             </CalendlyCTA>
           </li>
         </ul>
@@ -99,7 +99,7 @@ export default function Navbar() {
             <CalendlyCTA
               ctaSource="navbar_mobile"
               serviceType="general"
-              ctaLabel="Umów Darmową Konsultację"
+              ctaLabel="Umów rozmowę"
               onClick={closeMenu}
               style={{
                 color: 'var(--primary)',
@@ -109,7 +109,7 @@ export default function Navbar() {
                 padding: '10px 0'
               }}
             >
-              Umów Darmową Konsultację
+              Umów rozmowę
             </CalendlyCTA>
 
             <hr style={{width: '100%', borderColor: 'rgba(0,0,0,0.1)'}} />

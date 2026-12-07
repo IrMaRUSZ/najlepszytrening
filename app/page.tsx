@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Trener Personalny Łódź | Ireneusz Maruszewski | Fizjoterapeuta',
   },
-  description: 'Ból pleców, brak energii po pracy, ciało które odmawia posłuszeństwa? Trener personalny i fizjoterapeuta w Łodzi. Ponad 51 opinii ⭐. Pierwsza konsultacja 0 zł.',
+  description: 'Ból pleców, brak energii po pracy, ciało które odmawia posłuszeństwa? Trener personalny i fizjoterapeuta w Łodzi. Ponad 51 opinii ⭐.',
   alternates: {
     canonical: 'https://www.najlepszytrening.pl',
   },
   openGraph: {
     title: 'Trener Personalny Łódź | Ireneusz Maruszewski',
-    description: 'Trener personalny z wykształceniem fizjoterapeuty. Treningi w Łodzi i online. Darmowa konsultacja.',
+    description: 'Trener personalny z wykształceniem fizjoterapeuty. Treningi w Łodzi i online.',
     url: 'https://www.najlepszytrening.pl',
     type: 'website',
     images: [
@@ -122,14 +122,14 @@ export default function Home() {
             <CalendlyCTA
               ctaSource="home_hero"
               serviceType="general"
-              ctaLabel="Umów bezpłatną konsultację online"
+              ctaLabel="Umów rozmowę"
               className={`${styles.funnelBtn} ${styles.funnelBtnPrimary} ${styles.calendlyCta}`}
             >
               <CalendarCheck size={22} className={styles.calendlyIcon} />
-              <span>Umów bezpłatną konsultację online</span>
+              <span>Umów rozmowę</span>
             </CalendlyCTA>
             <p className={styles.calendlyHint}>
-              15 minut online · bez zobowiązań · poznaję Twój cel i odpowiadam na pytania
+              15 minut · poznaję Twój cel · umawiamy pierwszy trening
             </p>
           </div>
 
@@ -199,11 +199,11 @@ export default function Home() {
           <CalendlyCTA
             ctaSource="home_quick_proof"
             serviceType="general"
-            ctaLabel="Umów bezpłatną konsultację online"
+            ctaLabel="Umów rozmowę"
             className={`${styles.funnelBtn} ${styles.funnelBtnPrimary} ${styles.quickProofButton}`}
           >
             <CalendarCheck size={22} />
-            <span>Umów bezpłatną konsultację online</span>
+            <span>Umów rozmowę</span>
           </CalendlyCTA>
         </div>
       </section>

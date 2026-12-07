@@ -13,14 +13,14 @@ export const FAQSection = () => {
         <article className={styles.quickProofCard} style={{ textAlign: 'left' }}>
           <h3>Jaka jest cena treningu personalnego w Łodzi?</h3>
           <p>
-            Cena (cennik) zależy od wybranego pakietu i częstotliwości spotkań. Ponieważ stawiam na jakość i bezpieczeństwo (łącząc wiedzę fizjoterapeuty z doświadczeniem trenera), unikam masowego podejścia. <strong>Pierwsza konsultacja online (15 minut) jest zawsze w 100% bezpłatna</strong>. Porozmawiamy o Twoim celu, po czym dobierzemy najlepszą i najkorzystniejszą formę współpracy.
+            Cena (cennik) zależy od wybranego pakietu i częstotliwości spotkań. Ponieważ stawiam na jakość i bezpieczeństwo (łącząc wiedzę fizjoterapeuty z doświadczeniem trenera), unikam masowego podejścia. <strong>Pojedynczy trening: 250 zł. Pakiet 10 treningów: 180 zł za sesję. Pakiet 20 treningów: 160 zł za sesję. Pakiety płatne z góry.</strong> Na pierwszym treningu poznam Twój cel, po czym dobierzemy najlepszą i najkorzystniejszą formę współpracy.
           </p>
         </article>
 
         <article className={styles.quickProofCard} style={{ textAlign: 'left' }}>
-          <h3>W jakich dzielnicach Łodzi prowadzisz treningi?</h3>
+          <h3>Gdzie odbywają się treningi?</h3>
           <p>
-            Stacjonarnie najczęściej spotkamy się na siłowni Just Gym (ul. Gojawiczyńskiej). Współpracuję z podopiecznymi z całej Łodzi – m.in. <strong>Widzew, Górna, Bałuty, Retkinia czy Centrum</strong>. Jeśli szukasz trenera personalnego z dojazdem, daj znać podczas darmowej konsultacji – sprawdzimy opcje i lokalizacje. Współpracuję również z wieloma osobami w 100% online.
+            Treningi stacjonarne odbywają się na siłowni Just Gym (ul. Poli Gojawiczyńskiej 26, Dąbrowa). Trenują u mnie osoby z całej Łodzi: <strong>Widzew, Górna, Bałuty, Retkinia, Centrum</strong>. Prowadzę też współpracę w 100% online.
           </p>
         </article>
 

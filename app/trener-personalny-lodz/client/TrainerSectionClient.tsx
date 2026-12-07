@@ -134,7 +134,7 @@ const TrainerSectionClient = () => {
   const faqItems = [
     {
       question: "Ile kosztuje trener personalny w Łodzi?",
-      answer: "Pojedynczy trening to koszt 220 zł. Pakiet dziesięciu treningów to 180 zł za sesję, a pakiet dwudziestu treningów kosztuje 160 zł za sesję. Pierwsza konsultacja jest bezpłatna."
+      answer: "Pojedynczy trening to koszt 250 zł. Pakiet dziesięciu treningów to 180 zł za sesję, a pakiet dwudziestu treningów kosztuje 160 zł za sesję. Pakiety są płatne z góry. Pierwszy trening zaczyna się od wywiadu i testów ruchowych."
     },
     {
       question: "Zbyt wiele nieudanych prób treningowych? Dlaczego tym razem może być inaczej?",
@@ -180,7 +180,7 @@ const TrainerSectionClient = () => {
 
             <p className={styles.eyebrow}>TRENER PERSONALNY I FIZJOTERAPEUTA</p>
             <h1 className={styles.heroTitle}>
-              Trener personalny Łódź <span>Just Gym i dojazd</span>
+              Trener personalny Łódź <span>Just Gym Dąbrowa</span>
             </h1>
 
             <p className={styles.differenceStatement}>
@@ -197,7 +197,7 @@ const TrainerSectionClient = () => {
                 onAction={scrollToCalendly}
                 ctaSource="trainer_hero_early"
                 serviceType="personal_training_lodz"
-                ctaLabel="Umów darmową diagnozę"
+                ctaLabel="Umów rozmowę"
                 className={styles.heroCta}
               >
                 📅 15 minut rozmowy.
@@ -319,10 +319,10 @@ const TrainerSectionClient = () => {
                 onAction={scrollToCalendly}
                 ctaSource="trainer_hero"
                 serviceType="personal_training_lodz"
-                ctaLabel="Umów darmową diagnozę"
+                ctaLabel="Umów rozmowę"
                 className={styles.heroCta}
               >
-                Umów darmową diagnozę
+                Umów rozmowę
                 <ArrowRight size={20} aria-hidden="true" />
               </CalendlyCTA>
             </div>
@@ -347,10 +347,10 @@ const TrainerSectionClient = () => {
                 onAction={scrollToCalendly}
                 ctaSource="trainer_hero_mobile"
                 serviceType="personal_training_lodz"
-                ctaLabel="Umów darmową diagnozę"
+                ctaLabel="Umów rozmowę"
                 className={styles.heroCta}
               >
-                Umów darmową diagnozę
+                Umów rozmowę
                 <ArrowRight size={20} aria-hidden="true" />
               </CalendlyCTA>
             </div>
@@ -374,9 +374,9 @@ const TrainerSectionClient = () => {
           </p>
 
           <div className={styles.heroActions}>
-            <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="trainer_hero" serviceType="personal_training_lodz" ctaLabel="Umów darmową diagnozę" className={styles.mainCtaButton}>
+            <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="trainer_hero" serviceType="personal_training_lodz" ctaLabel="Umów rozmowę" className={styles.mainCtaButton}>
               <CalendarCheck size={20} />
-              Umów darmową diagnozę
+              Umów rozmowę
             </CalendlyCTA>
             <p className={styles.guaranteeText}>
               <Shield size={16} /> Zero ukrytych kosztów. Brak zobowiązań po pierwszym spotkaniu.
@@ -455,14 +455,14 @@ const TrainerSectionClient = () => {
         <div className={styles.pricingWrapper}>
           <h2 className={styles.sectionTitle}>Inwestycja w Twoje zdrowie</h2>
           <p className={styles.subtitle} style={{textAlign: 'center', marginBottom: '2rem'}}>
-            Cenię pełną transparentność. Oto moje stawki. Jednak nie sprzedaję pakietów w ciemno. Zaczynamy zawsze od darmowej diagnozy.
+            Cenię pełną transparentność. Oto moje stawki. Nie sprzedaję pakietów w ciemno. Zaczynamy zawsze od pierwszego treningu z diagnozą.
           </p>
 
           <div className={styles.pricingGrid}>
             <div className={`${styles.pricingCard} ${styles.pricingCardPrimary}`}>
               <div className={styles.pricingBadge}>KROK 1 ZACZNIJ TUTAJ</div>
-              <h3 className={styles.pricingCardTitle}>Konsultacja i Diagnoza</h3>
-              <div className={styles.pricingPrice}>0 zł</div>
+              <h3 className={styles.pricingCardTitle}>Pierwszy trening z diagnozą</h3>
+              <div className={styles.pricingPrice}>250 zł</div>
               
               <ul className={styles.pricingList}>
                 <li className={styles.pricingListItem}>
@@ -479,21 +479,21 @@ const TrainerSectionClient = () => {
                 </li>
               </ul>
 
-              <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="trainer_pricing" serviceType="personal_training_lodz" ctaLabel="Zarezerwuj bezpłatne miejsce" className={styles.ctaButton} style={{width: '100%', gap: '10px'}}>
-                <CalendarCheck size={20} /> Zarezerwuj bezpłatne miejsce
+              <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="trainer_pricing" serviceType="personal_training_lodz" ctaLabel="Umów rozmowę" className={styles.ctaButton} style={{width: '100%', gap: '10px'}}>
+                <CalendarCheck size={20} /> Umów rozmowę
               </CalendlyCTA>
             </div>
 
             <div className={`${styles.pricingCard} ${styles.pricingCardSecondary}`}>
               <div className={styles.lockIcon}><Lock size={24} /></div>
               <h3 className={styles.pricingCardTitle}>
-                Stała współpraca <span className={styles.pricingSubTitle}>(Opcja po konsultacji)</span>
+                Stała współpraca <span className={styles.pricingSubTitle}>(Opcja po pierwszym treningu)</span>
               </h3>
               
               <div className={styles.pricingRowsContainer}>
                 <div className={styles.pricingRow}>
                   <span className={styles.pricingName}>Pojedynczy trening</span>
-                  <span className={styles.pricingValue}>220 zł</span>
+                  <span className={styles.pricingValue}>250 zł</span>
                 </div>
                 
                 <div className={`${styles.pricingRow} ${styles.pricingRowHighlight}`}>
@@ -509,6 +509,7 @@ const TrainerSectionClient = () => {
                   <span className={styles.pricingValue}>160 zł <span style={{fontSize:'0.8rem', fontWeight:'normal'}}>za sesję</span></span>
                 </div>
               </div>
+              <p className={styles.pricingHighlightText} style={{textAlign: 'center', marginTop: '0.75rem'}}>Pakiety płatne z góry, przed pierwszym treningiem z pakietu.</p>
 
               <div className={styles.pricingDisclaimer}>
                 <Shield size={20} style={{flexShrink: 0}} />
@@ -538,8 +539,7 @@ const TrainerSectionClient = () => {
         <div className={styles.napContainer}>
           <h2 className={styles.sectionTitle} style={{ marginBottom: '1rem' }}>Gdzie trenujemy?</h2>
           <p className={styles.subtitle}>
-            Stacjonarnie pracuję z podopiecznymi na siłowni <strong>Just Gym przy ulicy Gojawiczyńskiej</strong>. 
-            Istnieje też możliwość dojazdu do kilku dzielnic Łodzi.
+            Stacjonarnie pracuję z podopiecznymi na siłowni <strong>Just Gym przy ulicy Gojawiczyńskiej</strong>.
           </p>
 
           <address className={styles.napAddress}>
@@ -565,9 +565,9 @@ const TrainerSectionClient = () => {
         </div>
 
         <div ref={calendlyRef} className={styles.calendlyContainer}>
-          <h2 className={styles.calendlyTitle}>Wybierz termin darmowej diagnozy</h2>
+          <h2 className={styles.calendlyTitle}>Wybierz termin rozmowy</h2>
           <p className={styles.calendlySubtitle}>
-            To zajmie zaledwie chwilę. Wybierz datę w kalendarzu poniżej. Zero zobowiązań. Porozmawiajmy i sprawdźmy, w jaki sposób mogę Ci pomóc.
+            To zajmie zaledwie chwilę. Wybierz datę w kalendarzu poniżej. Porozmawiamy o Twoim celu i umówimy pierwszy trening.
           </p>
           
           {/* Memoizacja - uodparnia iframe na resetowanie przez karuzelę zdjęć */}
@@ -578,7 +578,7 @@ const TrainerSectionClient = () => {
                 width="100%"
                 height="100%"
                 frameBorder="0"
-                title="Zarezerwuj darmową diagnozę"
+                title="Zarezerwuj rozmowę"
               ></iframe>
             </div>
           ), [])}

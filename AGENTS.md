@@ -2,7 +2,7 @@
 
 Strona należy do Ireneusza Maruszewskiego, trenera personalnego i fizjoterapeuty działającego w Łodzi.
 
-Głównym celem strony jest zwiększenie liczby zapisów na bezpłatną konsultację online przez Calendly.
+Głównym celem strony jest zwiększenie liczby zapisów na rozmowę przez Calendly. Na rozmowie Irek umawia pierwszy płatny trening (250 zł). Darmowej konsultacji ani diagnozy 0 zł nie ma od 7.12.2026.
 
 ## Pozycjonowanie
 
@@ -55,7 +55,7 @@ Podnagłówek:
 
 Główne CTA:
 
-"Umów bezpłatną konsultację online"
+"Umów rozmowę"
 
 ## Dowody społeczne
 

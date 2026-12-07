@@ -170,7 +170,7 @@ const PostLayout: React.FC<PostLayoutProps> = ({
             href={href}
             ctaSource="blog_article"
             serviceType="content"
-            ctaLabel={typeof children === 'string' ? children : 'Link do konsultacji Calendly'}
+            ctaLabel={typeof children === 'string' ? children : 'Umów rozmowę'}
             className={styles.link}
           >
             {children}
@@ -363,7 +363,7 @@ const PostLayout: React.FC<PostLayoutProps> = ({
             <p>Zapraszam na treningi personalne w Łodzi lub online. Otrzymasz indywidualny plan treningowy i wsparcie na każdym kroku.</p>
             <div className={styles.ctaButtons}>
               <Link href="/kontakt" className={styles.primaryCta}>
-                Umów konsultację
+                Umów rozmowę
                 <ArrowRight size={18} />
               </Link>
               <Link href="/trener-personalny-lodz" className={styles.secondaryCta}>

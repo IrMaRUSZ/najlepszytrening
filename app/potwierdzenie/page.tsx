@@ -23,7 +23,7 @@ export default function PotwierdzeniePage() {
         <CheckCircle size={80} color="#fca311" style={{ margin: '0 auto 2rem' }} />
         <h1 style={{ fontSize: '2.5rem', marginBottom: '1rem', color: '#fff' }}>Rezerwacja potwierdzona!</h1>
         <p style={{ fontSize: '1.2rem', color: '#9ca3af', marginBottom: '2rem', lineHeight: '1.6' }}>
-          Dziękuję za umówienie konsultacji. Szczegóły spotkania zostały wysłane na Twój adres e-mail. 
+          Dziękuję za umówienie terminu. Szczegóły spotkania zostały wysłane na Twój adres e-mail. 
           Do zobaczenia na treningu!
         </p>
         <Link 

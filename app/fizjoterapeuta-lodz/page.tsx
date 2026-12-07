@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Fizjoterapeuta i Trener Medyczny Łódź | Ireneusz Maruszewski',
   },
-  description: "Fizjoterapeuta sportowy i trener medyczny w Łodzi. Pomagam wrócić do pełnej sprawności po kontuzjach, operacjach i w bólach kręgosłupa. Umów darmową konsultację!",
+  description: "Fizjoterapeuta sportowy i trener medyczny w Łodzi. Pomagam wrócić do pełnej sprawności po kontuzjach, operacjach i w bólach kręgosłupa. Umów rozmowę.",
   keywords: "fizjoterapeuta łódź, fizjoterapeuta sportowy łódź, trener medyczny łódź, trening medyczny, fizjoterapia łódź, ból kręgosłupa, powrót do sportu",
   openGraph: {
     title: "Fizjoterapeuta Sportowy i Trener Medyczny Łódź | Ireneusz Maruszewski",

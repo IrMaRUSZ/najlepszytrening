@@ -46,11 +46,11 @@ const PhysioSectionClient = () => {
     },
     {
       question: "Jak wygląda pierwsze spotkanie i konsultacja?",
-      answer: "Pierwsze spotkanie jest darmowe i polega na dogłębnej diagnostyce. Przeprowadzam wywiad, sprawdzam Twoją postawę, zakresy ruchomości w stawach i wykonuję testy funkcjonalne. Szukam przyczyny Twojego bólu lub ograniczeń, a nie tylko skupiam się na objawach."
+      answer: "Pierwsze spotkanie to pierwsza sesja treningu medycznego. Zaczynam od dogłębnej diagnostyki. Przeprowadzam wywiad, sprawdzam Twoją postawę, zakresy ruchomości w stawach i wykonuję testy funkcjonalne. Szukam przyczyny Twojego bólu lub ograniczeń, a nie tylko skupiam się na objawach."
     },
     {
       question: "Ile kosztuje wizyta fizjoterapeutyczna oraz trening medyczny?",
-      answer: "Pojedyncza sesja treningu medycznego i rehabilitacji ruchowej to koszt 180 zł. Przy dłuższej współpracy w pakietach cena spada do 160 zł za sesję przy dziesięciu treningach oraz 140 zł za sesję przy dwudziestu treningach. Pierwsza diagnoza jest całkowicie darmowa."
+      answer: "Pojedyncza sesja treningu medycznego i rehabilitacji ruchowej to koszt 250 zł. Przy dłuższej współpracy w pakietach cena spada do 180 zł za sesję przy dziesięciu treningach oraz 160 zł za sesję przy dwudziestu treningach. Pakiety są płatne z góry. Diagnoza jest częścią pierwszej sesji."
     }
   ];
 
@@ -91,9 +91,9 @@ const PhysioSectionClient = () => {
           </p>
 
           <div className={styles.heroActions}>
-            <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="physio_hero" serviceType="physiotherapy_lodz" ctaLabel="Umów darmową diagnozę" className={styles.mainCtaButton}>
+            <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="physio_hero" serviceType="physiotherapy_lodz" ctaLabel="Umów rozmowę" className={styles.mainCtaButton}>
               <CalendarCheck size={20} />
-              Umów darmową diagnozę
+              Umów rozmowę
             </CalendlyCTA>
             <p className={styles.guaranteeText}>
               <Shield size={16} /> Zero ukrytych kosztów. Brak zobowiązań po pierwszej wizycie.
@@ -171,15 +171,15 @@ const PhysioSectionClient = () => {
         <div className={styles.pricingWrapper}>
           <h2 className={styles.sectionTitle}>Inwestycja w Twoje Zdrowie i Ciało bez Bólu</h2>
           <p className={styles.subtitle} style={{textAlign: 'center', marginBottom: '2rem'}}>
-            Zanim zapłacisz mi złotówkę, muszę sprawdzić z czym mamy do czynienia. Nie zgaduję. 
-            Rozpoczynamy od darmowej diagnostyki funkcjonalnej, by ułożyć bezpieczny plan działania.
+            Pierwsza sesja zaczyna się od diagnostyki funkcjonalnej. 
+            Najpierw sprawdzam, z czym mamy do czynienia, potem układam bezpieczny plan działania.
           </p>
 
           <div className={styles.pricingGrid}>
             <div className={`${styles.pricingCard} ${styles.pricingCardPrimary}`}>
               <div className={styles.pricingBadge}>KROK 1 ZACZNIJ TUTAJ</div>
-              <h3 className={styles.pricingCardTitle}>Diagnoza Fizjoterapeutyczna</h3>
-              <div className={styles.pricingPrice}>0 zł</div>
+              <h3 className={styles.pricingCardTitle}>Pierwsza sesja z diagnozą</h3>
+              <div className={styles.pricingPrice}>250 zł</div>
               
               <ul className={styles.pricingList}>
                 <li className={styles.pricingListItem}>
@@ -196,8 +196,8 @@ const PhysioSectionClient = () => {
                 </li>
               </ul>
 
-              <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="physio_pricing" serviceType="physiotherapy_lodz" ctaLabel="Umów darmową diagnozę" className={styles.ctaButton} style={{width: '100%', gap: '10px'}}>
-                <CalendarCheck size={20} /> Umów darmową diagnozę
+              <CalendlyCTA mode="action" onAction={scrollToCalendly} ctaSource="physio_pricing" serviceType="physiotherapy_lodz" ctaLabel="Umów rozmowę" className={styles.ctaButton} style={{width: '100%', gap: '10px'}}>
+                <CalendarCheck size={20} /> Umów rozmowę
               </CalendlyCTA>
             </div>
 
@@ -210,7 +210,7 @@ const PhysioSectionClient = () => {
               <div className={styles.pricingRowsContainer}>
                 <div className={styles.pricingRow}>
                   <span className={styles.pricingName}>Pojedyncza sesja około 60 minut</span>
-                  <span className={styles.pricingValue}>180 zł</span>
+                  <span className={styles.pricingValue}>250 zł</span>
                 </div>
                 
                 <div className={`${styles.pricingRow} ${styles.pricingRowHighlight}`}>
@@ -218,18 +218,19 @@ const PhysioSectionClient = () => {
                     <span className={styles.pricingName}>Pakiet dziesięciu sesji</span>
                     <span className={styles.pricingHighlightText}>Polecany przy urazach</span>
                   </div>
-                  <span className={styles.pricingValue}>160 zł <span style={{fontSize:'0.8rem', fontWeight:'normal'}}>za sesję</span></span>
+                  <span className={styles.pricingValue}>180 zł <span style={{fontSize:'0.8rem', fontWeight:'normal'}}>za sesję</span></span>
                 </div>
                 
                 <div className={styles.pricingRow}>
                   <span className={styles.pricingName}>Pakiet dwudziestu sesji</span>
-                  <span className={styles.pricingValue}>140 zł <span style={{fontSize:'0.8rem', fontWeight:'normal'}}>za sesję</span></span>
+                  <span className={styles.pricingValue}>160 zł <span style={{fontSize:'0.8rem', fontWeight:'normal'}}>za sesję</span></span>
                 </div>
               </div>
+              <p className={styles.pricingHighlightText} style={{textAlign: 'center', marginTop: '0.75rem'}}>Pakiety płatne z góry, przed pierwszym treningiem z pakietu.</p>
 
               <div className={styles.pricingDisclaimer}>
                 <Shield size={20} style={{flexShrink: 0}} />
-                <p>Rehabilitacja aktywna to proces. Wymaga wywiadu medycznego, dlatego pierwszym krokiem jest darmowa konsultacja.</p>
+                <p>Rehabilitacja aktywna to proces. Wymaga wywiadu medycznego, dlatego pierwsza sesja zaczyna się od diagnozy.</p>
               </div>
             </div>
           </div>
@@ -284,7 +285,7 @@ const PhysioSectionClient = () => {
         <div ref={calendlyRef} className={styles.calendlyContainer}>
           <h2 className={styles.calendlyTitle}>Zrób pierwszy krok do sprawności</h2>
           <p className={styles.calendlySubtitle}>
-            Wybierz termin poniżej. Na darmowej konsultacji zdiagnozuję Twój problem, wykonamy testy ruchowe i powiem Ci dokładnie, jak mogę pomóc w Twoim przypadku.
+            Wybierz termin rozmowy poniżej. Opowiesz mi o swoim problemie, a ja umówię Cię na pierwszą sesję z diagnozą i testami ruchowymi.
           </p>
           
           {React.useMemo(() => (
@@ -294,7 +295,7 @@ const PhysioSectionClient = () => {
                 width="100%"
                 height="100%"
                 frameBorder="0"
-                title="Zarezerwuj darmową diagnozę fizjoterapeutyczną"
+                title="Zarezerwuj rozmowę"
               ></iframe>
             </div>
           ), [])}

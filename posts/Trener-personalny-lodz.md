@@ -27,7 +27,7 @@ categories: ['Trening Personalny', 'Fitness Łódź']
   - [Osób chcących poprawić siłę i sprawność](#osób-chcących-poprawić-siłę-i-sprawność)
   - [Początkujących i zaawansowanych](#początkujących-i-zaawansowanych)
 - [Opinie moich klientow](#opinie-moich-klientow)
-- [Umow sie na bezplatna konsultacje](#umow-sie-na-bezplatna-konsultacje)
+- [Umow sie na rozmowe](#umow-sie-na-rozmowe)
 - [Najczesciej zadawane pytania (FAQ)](#najczesciej-zadawane-pytania-faq)
   - [Jak czesto powinienem trenowac z trenerem personalnym?](#jak-czesto-powinienem-trenowac-z-trenerem-personalnym)
   - [Jak dlugo trwa pojedynczy trening personalny?](#jak-dlugo-trwa-pojedynczy-trening-personalny)
@@ -80,10 +80,9 @@ Inwestycja w treningi personalne to inwestycja w swoje zdrowie i lepsze samopocz
 
 | Usługa | Cena | Co otrzymujesz? |
 |--------|------|-----------------|
-| Pojedynczy trening | 180 zł | Pełna sesja treningowa z indywidualnym prowadzeniem |
-| Pakiet 10 treningów | 160 zł/trening | Oszczędność + systematyczność = lepsze efekty |
-| Pakiet 30 treningów | 150 zł/trening | Najlepsza opcja dla długofalowych rezultatów |
-| Pierwsza konsultacja | Bezpłatna | Poznanie potrzeb, ocena możliwości, ustalenie celów |
+| Pojedynczy trening | 250 zł | Pełna sesja treningowa z indywidualnym prowadzeniem |
+| Pakiet 10 treningów | 180 zł/trening | Oszczędność + systematyczność = lepsze efekty |
+| Pakiet 20 treningów | 160 zł/trening | Najlepsza opcja dla długofalowych rezultatów |
 
 Wszystkie pakiety zawierają:
 - Indywidualnie dobrany plan treningowy
@@ -113,7 +112,7 @@ Dzięki aplikacji możesz na bieżąco śledzić swoje postępy, mieć dostęp d
 
 ## Pierwszy trening i konsultacja
 
-Nasza współpraca zawsze zaczyna się od bezpłatnej konsultacji, podczas której:
+Nasza współpraca zawsze zaczyna się od pierwszego treningu, podczas którego:
 
 1. **Przeprowadzam szczegółowy wywiad**, aby poznać Twoje cele, oczekiwania i historię treningową
 2. **Oceniam Twoją obecną formę** i możliwości
@@ -153,13 +152,13 @@ Moje podejście i skuteczność najlepiej potwierdzają opinie ponad 28 zadowolo
 
 > "Współpraca z Irkiem jest przyjemnością. Nie spotkacie się tutaj z 0:1 podejściem do treningów czy diety, katowaniem się i ograniczeniami za wszelką cenę czy naciąganiem na pseudo wiedzę treningowo-zdrowotną, przez którą nabawicie się kontuzji. Irek pomaga przejść drogę do celu bezpiecznie, bez stresu i z uśmiechem na twarzy!" - Agata Czyżewska
 
-## Umow sie na bezplatna konsultacje
+## Umow sie na rozmowe
 
-Jeśli szukasz profesjonalnego [trenera personalnego w Łodzi](/), który naprawdę pomoże Ci osiągnąć Twoje cele - skontaktuj się ze mną i umów na bezpłatną konsultację:
+Jeśli szukasz profesjonalnego [trenera personalnego w Łodzi](/), który naprawdę pomoże Ci osiągnąć Twoje cele - skontaktuj się ze mną i umów rozmowę:
 
 - 📞 [Zadzwoń i umów się na trening](/kontakt)
 - 📧 [Napisz wiadomość](/kontakt)
-- 📅 [Zarezerwuj bezpłatną konsultację](https://calendly.com/maruszewskiirek/new-meeting)
+- 📅 [Zarezerwuj rozmowę](https://calendly.com/maruszewskiirek/new-meeting)
 
 Pamiętaj, że pierwszy krok jest najtrudniejszy, ale obiecuję - nie pożałujesz tej decyzji. Razem stworzymy plan, który pozwoli Ci osiągnąć formę, o jakiej marzysz, w sposób bezpieczny i efektywny.
 
